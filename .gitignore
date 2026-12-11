@@ -1,0 +1,29 @@
+# Frontend
+/node_modules
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.db
+
+# Python virtual environment
+.venv/
+venv/
+
+# Backend uploads
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+
+# Misc
+.DS_Store
+*.pem
